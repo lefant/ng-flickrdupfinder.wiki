@@ -1,3 +1,3 @@
 Welcome to the ng-flickrdupfinder wiki!
 
-[gathering javascript debug output](./debug_javascript_firefox)
+[debugging-tagging-of-duplicates](debugging-tagging-of-duplicates)
